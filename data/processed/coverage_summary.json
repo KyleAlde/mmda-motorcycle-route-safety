@@ -1,0 +1,204 @@
+{
+  "source_file": "data\\original\\data_mmda_traffic_spatial.csv",
+  "records": 17312,
+  "date_range": [
+    "2018-08-20",
+    "2020-12-27"
+  ],
+  "time_parse_status": {
+    "parsed": 17160,
+    "missing": 122,
+    "unparsed": 15,
+    "ambiguous_bare_12_hour_time": 15
+  },
+  "coordinate_status": {
+    "inside_provisional_bbox_needs_visual_review": 17257,
+    "zero_coordinate": 55
+  },
+  "duplicate_candidate_rows": 572,
+  "monthly_record_counts": {
+    "2018-08": 319,
+    "2018-09": 885,
+    "2018-10": 1101,
+    "2018-11": 924,
+    "2018-12": 782,
+    "2019-01": 920,
+    "2019-02": 854,
+    "2019-03": 1045,
+    "2019-04": 825,
+    "2019-05": 814,
+    "2019-06": 800,
+    "2019-07": 906,
+    "2019-08": 901,
+    "2019-09": 833,
+    "2019-10": 855,
+    "2019-11": 746,
+    "2019-12": 612,
+    "2020-01": 781,
+    "2020-02": 775,
+    "2020-03": 292,
+    "2020-04": 11,
+    "2020-05": 75,
+    "2020-06": 69,
+    "2020-09": 242,
+    "2020-10": 431,
+    "2020-11": 292,
+    "2020-12": 222
+  },
+  "top_cities": [
+    [
+      "Quezon City",
+      8725
+    ],
+    [
+      "Mandaluyong",
+      2978
+    ],
+    [
+      "Makati City",
+      2431
+    ],
+    [
+      "Pasig City",
+      1723
+    ],
+    [
+      "Pasay City",
+      445
+    ],
+    [
+      "Manila",
+      354
+    ],
+    [
+      "San Juan",
+      121
+    ],
+    [
+      "Marikina",
+      119
+    ],
+    [
+      "ParaÃ±aque",
+      107
+    ],
+    [
+      "Kalookan City",
+      70
+    ],
+    [
+      "Taguig",
+      36
+    ],
+    [
+      "Valenzuela",
+      5
+    ],
+    [
+      "Malabon",
+      4
+    ],
+    [
+      "Parañaque",
+      4
+    ],
+    [
+      "Navotas",
+      3
+    ]
+  ],
+  "top_incident_types": [
+    [
+      "VEHICULAR ACCIDENT",
+      11781
+    ],
+    [
+      "STALLED BUS DUE TO MECHANICAL PROBLEM",
+      865
+    ],
+    [
+      "MULTIPLE COLLISION",
+      631
+    ],
+    [
+      "STALLED CAR DUE TO MECHANICAL PROBLEM",
+      594
+    ],
+    [
+      "STALLED TRUCK DUE TO MECHANICAL PROBLEM",
+      396
+    ],
+    [
+      "SELF ACCIDENT",
+      257
+    ],
+    [
+      "STALLED VAN DUE TO MECHANICAL PROBLEM",
+      212
+    ],
+    [
+      "STALLED SUV DUE TO MECHANICAL PROBLEM",
+      178
+    ],
+    [
+      "STALLED AUV DUE TO MECHANICAL PROBLEM",
+      140
+    ],
+    [
+      "STALLED TAXI DUE TO MECHANICAL PROBLEM",
+      134
+    ],
+    [
+      "STALLED DUMP TRUCK DUE TO MECHANICAL PROBLEM",
+      120
+    ],
+    [
+      "STALLED TRAILER TRUCK DUE TO MECHANICAL PROBLEM",
+      116
+    ],
+    [
+      "ONGOING DPWH ROAD PATCHING",
+      110
+    ],
+    [
+      "STALLED CLOSED VAN DUE TO MECHANICAL PROBLEM",
+      101
+    ],
+    [
+      "RALLYIST",
+      96
+    ],
+    [
+      "STALLED PUJ DUE TO MECHANICAL PROBLEM",
+      81
+    ],
+    [
+      "STALLED ELF TRUCK DUE TO MECHANICAL PROBLEM",
+      76
+    ],
+    [
+      "STALLED WING VAN DUE TO MECHANICAL PROBLEM",
+      42
+    ],
+    [
+      "STALLED L300 DUE TO MECHANICAL PROBLEM",
+      41
+    ],
+    [
+      "HIT AND RUN",
+      40
+    ]
+  ],
+  "provisional_bbox_wgs84": {
+    "west": 120.8,
+    "south": 14.3,
+    "east": 121.2,
+    "north": 14.85
+  },
+  "limitations": [
+    "The provisional bounding box is a broad screen, not proof of coordinate correctness.",
+    "No road network was supplied; no road-segment matching was performed.",
+    "Duplicate flags identify candidates only and do not remove records.",
+    "All incident types are retained regardless of motorcycle involvement."
+  ]
+}
